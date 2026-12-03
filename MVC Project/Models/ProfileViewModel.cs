@@ -8,4 +8,6 @@ public class ProfileViewModel
     public string Bio      { get; set; } = "";
     public List<string> Skills { get; set; } = new();
     public string? ImagePath { get; set; }
+    public string ThemeClass { get; set; } = "";
+    public bool UseCatFrame { get; set; } = true;
 }

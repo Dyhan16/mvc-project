@@ -1,14 +1,22 @@
 @model MVC_Project.Models.ProfileViewModel
 @{
     ViewData["Title"] = "Profile";
+    ViewData["Theme"] = Model.ThemeClass;
 }
 
 <div class="profile-card">
     @if (!string.IsNullOrEmpty(Model.ImagePath))
     {
-        <div class="pfp-wrap">
+        if (Model.UseCatFrame)
+        {
+            <div class="pfp-wrap">
+                <img src="@Model.ImagePath" alt="Profile picture of @Model.FullName" class="avatar-img" />
+            </div>
+        }
+        else
+        {
             <img src="@Model.ImagePath" alt="Profile picture of @Model.FullName" class="avatar-img" />
-        </div>
+        }
     }
     else
     {

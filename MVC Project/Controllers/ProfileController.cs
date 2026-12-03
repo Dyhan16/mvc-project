@@ -14,7 +14,9 @@ public class ProfileController : Controller
             School = "Polytechnic University of the Philippines",
             Bio = "✨hello.✨\n" + "Age: 21\n" + "Height: 5\'4\"\n" + "Hobbies: Designing, Art, Computer, Gaming, Event Management",
             ImagePath = "/images/profile-marvin.jpg",
-            Skills    = new List<string> { "C#", "C", "Java", "Python", "CSS" }
+            Skills    = new List<string> { "C#", "C", "Java", "Python", "CSS" },
+            ThemeClass = "theme-marvin",
+            UseCatFrame = false
         };
         return View("Index", model);
     }
