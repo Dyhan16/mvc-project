@@ -23,11 +23,11 @@ body {
 
 :root {
     --font-main: 'Fredoka', sans-serif;
-    --brand: #1e40af;
-    --brand-light: #eff6ff;
-    --text: #334155;
-    --muted: #64748b;
-    --highlight: #2563eb;
+    --brand: #5aa9e6;
+    --brand-light: #e6f3fc;
+    --text: #4a4a5a;
+    --muted: #8a94a6;
+    --highlight: #f9b8c4;
 }
 
 body {
@@ -52,7 +52,11 @@ body {
 .nav-link:hover {
     color: var(--brand) !important;
 }
-
+.nav-pic {
+    height: 40px;
+    width: auto;
+    margin-left: auto;
+}
 .page-header {
     text-align: center;
     margin: 2rem 0;
@@ -91,6 +95,8 @@ body {
     justify-content: center;
 }
 .avatar-img {
+    position: relative;
+    z-index: 1;
     width: 140px;
     height: 140px;
     margin: 0 auto 1rem;
@@ -99,6 +105,43 @@ body {
     object-fit: cover;
     border: 4px solid var(--brand);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.pfp-wrap {
+    position: relative;
+    width: 140px;
+    margin: 30px auto 1rem;
+}
+.pfp-wrap::before,.pfp-wrap::after {
+    content: "";
+    position: absolute;
+    top: -22px;
+    width: 0;
+    height: 0;
+    border-left: 25px solid transparent;
+    border-right: 25px solid transparent;
+    border-bottom: 45px solid var(--brand);
+}
+.pfp-wrap::before { left: 8px;  transform: rotate(-15deg); }
+.pfp-wrap::after  { right: 8px; transform: rotate(15deg); }
+.page-header h1::before,
+.page-header h1::after {
+    content: "";
+    display: inline-block;
+    width: 45px;
+    height: 45px;
+    margin: 0 12px;
+    vertical-align: middle;
+    background: url('../images/hachi.png') no-repeat center / contain;
+}
+.profile-card h4::before,
+.profile-card h4::after {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    margin: 0 8px;
+    vertical-align: middle;
+    background: url('../images/hachi.png') no-repeat center / contain;
 }
 .bio {
     white-space: pre-line;

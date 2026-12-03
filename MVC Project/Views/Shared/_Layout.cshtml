@@ -15,7 +15,7 @@
     <header>
         <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
             <div class="container-fluid">
-                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">MVC Project - Barrios</a>
+                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">MVC Project - Barrios &amp; Hermida</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
                         aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
@@ -30,11 +30,13 @@
                                 Menu
                             </a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" asp-controller="Profile" asp-action="Index">Profile</a></li>
+                                <li><a class="dropdown-item" asp-controller="Profile" asp-action="Marvin">About Marvin</a></li>
+                                <li><a class="dropdown-item" asp-controller="Profile" asp-action="Hans">About Hans</a></li>
                                 <li><a class="dropdown-item" asp-controller="Portfolio" asp-action="Index">Portfolio</a></li>
                             </ul>
                         </li>
                     </ul>
+                    <img src="~/images/hachi.png" class="nav-pic" alt="" />
                 </div>
             </div>
         </nav>
@@ -47,7 +49,7 @@
 
     <footer class="border-top footer text-muted">
         <div class="container">
-            &copy; 2026 - MVC Project - Barrios
+            &copy; 2026 - MVC Project - Barrios &amp; Hermida
         </div>
     </footer>
     <script src="~/lib/jquery/dist/jquery.min.js"></script>

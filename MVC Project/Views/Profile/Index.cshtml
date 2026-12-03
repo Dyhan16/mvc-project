@@ -6,7 +6,9 @@
 <div class="profile-card">
     @if (!string.IsNullOrEmpty(Model.ImagePath))
     {
-        <img src="@Model.ImagePath" alt="Profile picture of @Model.FullName" class="avatar-img" />
+        <div class="pfp-wrap">
+            <img src="@Model.ImagePath" alt="Profile picture of @Model.FullName" class="avatar-img" />
+        </div>
     }
     else
     {
