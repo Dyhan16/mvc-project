@@ -198,3 +198,19 @@ body {
     border-color: var(--highlight);
     color: #fff;
 }
+
+/* Marvin's theme: original blue shade, no cat decorations */
+.theme-marvin {
+    --brand: #1e40af;
+    --brand-light: #eff6ff;
+    --text: #334155;
+    --muted: #64748b;
+    --highlight: #2563eb;
+}
+.theme-marvin .nav-pic,
+.theme-marvin .page-header h1::before,
+.theme-marvin .page-header h1::after,
+.theme-marvin .profile-card h4::before,
+.theme-marvin .profile-card h4::after {
+    display: none;
+}
